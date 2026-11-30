@@ -1,0 +1,6 @@
+.idea/
+*.iml
+*.exe
+*.test
+*.out
+go.work.sum
